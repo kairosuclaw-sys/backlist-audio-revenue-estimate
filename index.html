@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backlist Audio Revenue Estimate — Find the titles in your catalog most likely to work in audio</title>
+<meta name="description" content="Get a practical first estimate of which rights-controlled titles in your backlist are strongest for an audio pilot, where multilingual expansion is most plausible, and whether a catalog audit call is worth the time.">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f8f7f4;--fg:#1f2937;--muted:#6b7280;--accent:#0f766e;--accent-hover:#115e59;
+  --surface:#ffffff;--border:#e5e7eb;--soft:#eef7f6;--radius:8px;
+  --font-body:Georgia,serif;--font-ui:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --max-w:720px;--section-gap:4.75rem;
+}
+html{font-size:18px;scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--fg);background:var(--bg);line-height:1.72;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-hover);text-decoration:underline}
+.wrap{max-width:var(--max-w);margin:0 auto;padding:0 1.5rem}
+section{padding:var(--section-gap) 0}
+section+section{border-top:1px solid var(--border)}
+header{padding:1.3rem 0;border-bottom:1px solid var(--border);background:rgba(248,247,244,.92);backdrop-filter:blur(8px);position:sticky;top:0}
+.header-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.logo{font-family:var(--font-ui);font-weight:700;font-size:1rem;color:var(--fg)}
+.nav-cta{font-family:var(--font-ui);font-size:.86rem;font-weight:700;color:var(--accent)}
+h1{font-size:2.3rem;line-height:1.18;letter-spacing:-.03em;margin-bottom:1.1rem;font-family:var(--font-ui);font-weight:750}
+h2{font-size:1.45rem;line-height:1.28;letter-spacing:-.02em;margin-bottom:1rem;font-family:var(--font-ui);font-weight:700}
+h3{font-size:1.02rem;line-height:1.35;margin-bottom:.55rem;font-family:var(--font-ui);font-weight:700}
+p{margin-bottom:1rem}
+ul,ol{margin-bottom:1rem;padding-left:1.35rem}
+li{margin-bottom:.35rem}
+.subhead{color:var(--muted);font-size:.95rem;line-height:1.65;margin-bottom:1.5rem}
+.eyebrow{display:inline-block;font-family:var(--font-ui);font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--soft);padding:.35rem .6rem;border-radius:999px;margin-bottom:1rem}
+.cta-row{margin-top:1.5rem}
+.cta-btn{display:inline-block;font-family:var(--font-ui);font-size:.95rem;font-weight:700;padding:.82rem 1.55rem;border-radius:var(--radius);background:var(--accent);color:#fff;transition:background .15s ease;border:none;cursor:pointer}
+.cta-btn:hover{background:var(--accent-hover);text-decoration:none;color:#fff}
+.cta-secondary{display:inline-block;font-family:var(--font-ui);font-size:.9rem;font-weight:600;margin-left:1rem;color:var(--accent)}
+.cta-helper{display:block;margin-top:.7rem;font-size:.85rem;color:var(--muted);font-family:var(--font-ui)}
+.card-grid{display:grid;gap:1rem;margin-top:1.25rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem 1.25rem}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.checklist{display:grid;gap:.7rem;margin-top:1.2rem}
+.check{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:.95rem 1rem;font-size:.95rem}
+.tier-grid{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1.25rem}
+@media(min-width:620px){.tier-grid{grid-template-columns:1fr 1fr}}
+.tier{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem}
+.tier ul{font-size:.92rem;padding-left:1.15rem}
+.highlight{background:var(--soft);border-color:#b9e2de}
+.stats{display:grid;gap:.8rem;margin-top:1.2rem}
+.stat{padding:1rem 1.05rem;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 var(--radius) var(--radius) 0}
+.stat strong{display:block;font-family:var(--font-ui);font-size:.92rem;margin-bottom:.2rem}
+details{border-bottom:1px solid var(--border);padding:1rem 0}
+details[open] summary{margin-bottom:.6rem}
+summary{font-family:var(--font-ui);font-weight:700;cursor:pointer;list-style:none;display:flex;align-items:center;gap:.55rem}
+summary::before{content:'+';font-size:1.1rem;color:var(--muted)}
+details[open] summary::before{content:'−'}
+details p{margin-bottom:.5rem;font-size:.95rem}
+footer{padding:2rem 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:.82rem;font-family:var(--font-ui)}
+@media(max-width:560px){html{font-size:16px}h1{font-size:1.86rem}.cta-secondary{margin-left:0;display:block;margin-top:.8rem}:root{--section-gap:3.5rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-inner">
+    <span class="logo">Backlist Audio Revenue Estimate</span>
+    <a href="#contact" class="nav-cta">Get the estimate</a>
+  </div>
+</header>
+
+<section id="hero">
+  <div class="wrap">
+    <span class="eyebrow">Audio pilot first</span>
+    <h1>How much audio revenue is still locked inside your backlist?</h1>
+    <p>Most indie publishers already own titles that could plausibly work in audio but never make it through the economics filter. The Catalog-to-Audio Localization Studio helps rights-controlled back catalogs become sellable audio products without defaulting to a traditional per-title studio workflow.</p>
+    <p class="subhead">Start with a free Backlist Audio Revenue Estimate. You share a few practical catalog details. We return an early read on likely pilot-title fit, multilingual expansion potential, and whether a catalog audit call is worth the time.</p>
+    <div class="cta-row">
+      <a href="#contact" class="cta-btn">Get Your Free Backlist Audio Estimate</a>
+      <a href="#estimate" class="cta-secondary">See what the estimate covers ↓</a>
+    </div>
+    <span class="cta-helper">Takes about 2 minutes. No call required.</span>
+  </div>
+</section>
+
+<section id="problem">
+  <div class="wrap">
+    <h2>Your catalog may be earning in one format and one language when it could be earning in more.</h2>
+    <p>You already did the expensive part: acquiring, editing, packaging, and controlling the rights to the work.</p>
+    <p>What usually stops audio expansion is not demand. It is production economics. Traditional audiobook workflows are expensive, slow, and hard to justify across a broad backlist — especially for niche nonfiction, specialized categories, or multilingual rollout tests.</p>
+    <p>That leaves revenue sitting inside rights-controlled text assets that never make the jump to audio.</p>
+    <div class="stats">
+      <div class="stat"><strong>The real bottleneck</strong> production cost and workflow friction, not lack of catalog material.</div>
+      <div class="stat"><strong>The commercial question</strong> which title is the smartest first pilot before anybody overcommits budget or team time.</div>
+      <div class="stat"><strong>The first move</strong> estimate the opportunity, then decide whether a one-title pilot is worth scoping.</div>
+    </div>
+  </div>
+</section>
+
+<section id="solution">
+  <div class="wrap">
+    <h2>We handle the messy middle between manuscript and sellable audio product.</h2>
+    <p>One scoped engagement. One title to start. A repeatable workflow if the pilot works.</p>
+    <div class="card-grid">
+      <div class="card">
+        <h3>What we help with</h3>
+        <ul>
+          <li>Title selection for the strongest first pilot</li>
+          <li>Manuscript cleanup and narration prep</li>
+          <li>Multilingual audio production</li>
+          <li>Pronunciation, structure, and chapter QA</li>
+          <li>Chapter files and metadata packaging</li>
+          <li>Sample chapter for marketing</li>
+          <li>Storefront and launch copy</li>
+        </ul>
+      </div>
+      <div class="card highlight">
+        <h3>What this is not</h3>
+        <p>Not a raw text-to-speech export. Not a giant catalog-wide promise on day one. The pilot is designed to answer a smaller commercial question first: which title is worth testing, in which format and language path, under realistic constraints.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why-now">
+  <div class="wrap">
+    <h2>The economics of backlist audio changed.</h2>
+    <p>AI narration and multilingual coverage improved enough that titles which never justified a traditional studio budget can now become plausible pilot candidates.</p>
+    <p>This matters most for publishers with:</p>
+    <div class="checklist">
+      <div class="check">Evergreen backlist titles with rights already controlled</div>
+      <div class="check">Nonfiction, niche, or specialist titles that deserve a leaner test path</div>
+      <div class="check">Limited internal production capacity</div>
+      <div class="check">Interest in testing new language markets without rebuilding operations from zero</div>
+    </div>
+  </div>
+</section>
+
+<section id="estimate">
+  <div class="wrap">
+    <h2>What the free estimate includes</h2>
+    <p>Before any pilot, the estimate gives your team a practical first read on whether this is worth pursuing now.</p>
+    <div class="tier-grid">
+      <div class="tier highlight">
+        <h3>Backlist Audio Revenue Estimate</h3>
+        <ul>
+          <li>A rough view of how many titles may be viable for audio</li>
+          <li>Likely pilot-title characteristics worth prioritizing first</li>
+          <li>Practical first-language expansion suggestions</li>
+          <li>A recommendation on whether a one-title pilot is worth scoping now</li>
+        </ul>
+      </div>
+      <div class="tier">
+        <h3>If the estimate looks promising</h3>
+        <ul>
+          <li>Prioritized first title with selection rationale</li>
+          <li>Narration-ready manuscript prep</li>
+          <li>Audio edition in 1–2 target languages</li>
+          <li>QA pass plus packaging and storefront copy</li>
+          <li>Recommendations for the next three titles</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="credibility">
+  <div class="wrap">
+    <h2>Built for publisher constraints, not generic AI narration demos.</h2>
+    <p>This offer is designed for real catalog operations:</p>
+    <ul>
+      <li>Rights-controlled content with real distribution intent</li>
+      <li>Titles where names, citations, or technical terms need review</li>
+      <li>Multilingual rollout where packaging quality matters</li>
+      <li>Small teams that need done-with-you launch assets, not another tool to manage</li>
+    </ul>
+    <p>The point is not to force every title into audio. The point is to find the first title that can justify the next move.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <details>
+      <summary>Do we need a huge catalog for this to be useful?</summary>
+      <p>No. A smaller rights-controlled catalog can still justify an estimate if there are evergreen titles, niche demand, or multilingual expansion potential worth testing.</p>
+    </details>
+    <details>
+      <summary>Is the estimate a quote?</summary>
+      <p>No. It is an early opportunity read to help you decide whether a catalog audit call or pilot scope is worth doing.</p>
+    </details>
+    <details>
+      <summary>What types of publishers fit best?</summary>
+      <p>Indie publishers, niche content businesses, and rights-holders with useful backlist depth and practical interest in testing audio without a full traditional production commitment on every title.</p>
+    </details>
+    <details>
+      <summary>Why not just produce everything with AI and see what happens?</summary>
+      <p>Because title selection, prep quality, pronunciation, packaging, and rollout discipline matter. A weak first pilot can teach the wrong lesson. The estimate exists to reduce that mistake.</p>
+    </details>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>See which titles in your backlist are leaving audio money on the table.</h2>
+    <p>Send a few basic catalog details and we will return a short estimate with likely pilot-title fit, first-language suggestions, and a recommended rollout path.</p>
+    <div class="cta-row">
+      <a href="mailto:kairosu.claw@gmail.com?subject=Backlist%20Audio%20Revenue%20Estimate&body=Hi,%0A%0AHere%20are%20my%20catalog%20details:%0A-%20How%20many%20titles%20do%20you%20control%20rights%20for%3F%0A-%20Primary%20genre%20or%20category%3A%0A-%20How%20many%20already%20have%20an%20audio%20edition%3F%0A-%20Are%20you%20currently%20selling%20in%20non-English%20markets%3F%0A-%20Anything%20else%20we%20should%20know%3F%0A" class="cta-btn">Get My Audio Revenue Estimate</a>
+      <span class="cta-helper">Reply with your rough catalog details. We’ll send an early read on likely pilot-title fit, language expansion potential, and whether a catalog audit call is worth the time.</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Backlist Audio Revenue Estimate</p>
+  </div>
+</footer>
+</body>
+</html>
